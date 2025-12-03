@@ -1,0 +1,70 @@
+# Unity Generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Mm]emoryCaptures/
+UserSettings/
+Logs/
+sysinfo.txt
+
+# Unity Cache
+Assets/AssetStoreTools*
+Assets/StreamingAssets/UnityPlayer.log
+Assets/StreamingAssets/UnityCrashHandler*
+
+# Packages
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.booproj
+
+# Visual Studio / JetBrains
+.vs/
+.IDEA/
+.idea/
+*.suo
+*.userprefs
+*.unityproj
+*.DotSettings
+
+# Rider project files
+*.ipr
+*.iws
+*.iml
+
+# Build Artifacts
+*.stacktrace
+*.apk
+*.aab
+*.xcodeproj/
+*.xcworkspace/
+*.xcworkspacedata
+*.xcuserdata/
+*.swp
+
+# Operating System Junk
+.DS_Store
+Thumbs.db
+
+# Crash / Temp files
+*.tmp
+*.temp
+*.log
+
+# Scriptable Render Pipeline Cache
+*.shadergraph.meta
+*.shadergraph
+*.vfx
+*.vfxgraph
+
+# TextMesh Pro
+Assets/TextMesh Pro/Resources/Fonts & Materials/
+
+# Cache and Misc
+/Build/
+*.bak
+*.orig
